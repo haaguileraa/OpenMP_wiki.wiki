@@ -1,5 +1,6 @@
 
-
+## If you want to generate the requirements.txt file, run:
+**` python -m pip freeze > requirements.txt `**
 
 # Python Installation:
 
