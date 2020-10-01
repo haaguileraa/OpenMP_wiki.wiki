@@ -64,3 +64,11 @@ You can run the App just by using:
 **`python .\index.py`**
 
 and go to the page (default): http://127.0.0.1:8050/apps/dash_plot  
+
+
+
+
+
+
+
+https://dash.plotly.com/deployment
